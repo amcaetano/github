@@ -21,3 +21,6 @@ git push origin main
 
 echo "✅ Repositório atualizado e enviado com sucesso para https://github.com/$usuario/$repositorio"
 
+
+
+# O script só funciona se o usuário estiver no diretório do repositório na máquina local.

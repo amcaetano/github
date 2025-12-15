@@ -42,3 +42,11 @@ OBS: O TEXTO QUE SERÁ ADICONADO AO COMMIT PRECISA ESTAR ENTRE ASPAS DUPLAS E TO
 
 11. baixar arquivos e atualizações do repositório remoto para o repositório local.
 ==> git pull origin main
+
+
+
+
+
+# Autor: Antonio Caetano
+
+# Atualizado no dia 15/12/2025 às 00:18

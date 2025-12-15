@@ -21,28 +21,24 @@ OBS: A CHAVE DE ACESSO APARECERÁ NA TELA DO TERMINAL, MAS AINDA SERA NECESSARIO
 5. Inserir chave na conta do github atraves da interface web
 ==> Acessa o profile > settings > ssh and gpg keys > new ssh key
 
-6. Iniciar o servico ssh/github no repositorio local
-==> git remote set-url origin git@github.com:nome-usuario/nome-repositorio.git
+6. Clonar repositorio na máquina local
+==> git clone https://github.com/nome-usuario/nome-repositorio.git
 
-7. Fazer teste de conexão
-==> ssh -T git@github.com
+OBS: CRIE REPOSITORIOS NOVOS NO GITHUB WEB E DEPOIS VOCE PODE COPIAR E/OU CRIAR ARQUIVOS E DIRETORIOS A APRTIR DA MAQUINA LOCAL E DEPOIS VOCÊ FAZ O PUSH PARA MÁQUINA REMOTA.
 
-8. Clonar o repositorio vazio no computador local
-==> git clone https://github.com/seu-usuario/seu-repositorio.git
-
-9. Copiar os arquivos e diretorios que voce deseja para o diretorio do repositorio
+7. Copiar os arquivos e diretorios que voce deseja para o diretorio do repositorio
 ==> cp -r /home/user/pasta ./nome-repositorio
 
-10. Acessar o diretorio do repositorio e adicionar os arquivos ao git
+8. Acessar o diretorio do repositorio e adicionar os arquivos ao git
 ==> git add .
 
-11. Adiconar um commit
+9. Adiconar um commit
 ==> git commit -m "Primeiro commit - adicionando arquivos do projeto"
 
 OBS: O TEXTO QUE SERÁ ADICONADO AO COMMIT PRECISA ESTAR ENTRE ASPAS DUPLAS E TODA VEZ QUE FOR ATUALIZADO O REPOSITORIO COM ARQUIVOS E DIRETORIOS NOVOS É NECESSÁRIO FAZER O COMMIT, POIS A LOGICA DA PLATAFORMA É QUE AS ATUALIZAÇÕES FIQUEM SEMELHANTES A UMA LINHA DO TEMPO COM O COMMIT ANTERIOR E POSTERIOR.
 
-12. Enviar arquivos e atualizações do repositorio local para o repositorio remoto do github
+10. Enviar arquivos e atualizações do repositorio local para o repositorio remoto do github
 ==> git push origin main
 
-13. baixar arquivos e atualizações do repositório remoto para o repositório local.
+11. baixar arquivos e atualizações do repositório remoto para o repositório local.
 ==> git pull origin main
